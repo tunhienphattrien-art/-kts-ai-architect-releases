@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "url": "https://github.com/tunhienphattrien-art/-kts-ai-architect-releases/blob/main/KTS_AI_Architect_1.1.0.rbz",
+  "url": "https://raw.githubusercontent.com/tunhienphattrien-art/-kts-ai-architect-releases/main/manifest.json",
   "sha256": "5dbd2b6783a6185095c40409ad2ac0d6af6dc607d845fab8f7fbdb3242302da3",
   "sig": "qIn6QnsrjjXgSppYx_Zc6F265tnbRhRQCGLHtm2SV8Gbda_04rs8Bg5-j-UTWO5r5xbpcPELmhZ8FSa35g7GjXmCGJNtI9WKYlWFvqy-leXabMD5_cH32e5h8vpWNADo88H4U2qhFP1abHzHZpJZNanwfOMl03HhRhyMU84aAjCySl7dX4ddmQQ2rlqBMZgWPltaub7_vEoTig8vS-A9s70kRsk9YiBKM9DxDSTIW4Z77xIreqg-NoXN5U1cOhPhOvbAMyehpmNJ4eWvNTRggaYwyrZfxtqlGc3A9Do1Mfb_F7X2flb1uIsezt4YtXvZ2J1KZkJc1ZKQkk9umzupxA",
   "notes": "Bỏ yêu cầu license, tự tìm API key, thêm nút Kết nối Claude, báo rõ khi thiếu địa chỉ manifest"
